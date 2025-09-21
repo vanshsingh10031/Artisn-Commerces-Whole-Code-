@@ -1,0 +1,6 @@
+[submodule "Frontend/frontend-app"]
+	path = Frontend/frontend-app
+	url = https://github.com/vanshsingh10031/Artisians-Commerce-Frontend.git
+[submodule "Backend"]
+	path = Backend
+	url = https://github.com/vanshsingh10031/Artisians-Commerce-Backend.git
